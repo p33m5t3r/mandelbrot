@@ -1,0 +1,6 @@
+.direnv/
+app
+test
+sokol/*.h
+compile_flags.txt
+*.o
